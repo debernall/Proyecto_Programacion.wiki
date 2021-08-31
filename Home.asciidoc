@@ -1,6 +1,26 @@
-Welcome to the Proyecto_Programacion wiki!
+## Parabolic Shot
+Parabolic shot es un juego que simula el lanzamiento de una bala de cañon que debe impactar contra un objetivo, este juego fue diseñado para la enseñanza de la física y surgió como un proyecto de la asignatura Programación e Introducción a los Métodos Numéricos en marzo de 2021. El jugador en cada uno de los diez niveles debe calcular las condiciones de lanzamiento teniendo en cuenta la posición del objetivo, los obstáculos que pueden surgir, la gravedad del planeta y las condiciones de la atmosfera. Para superar todos los niveles es necesario tener conocimientos de mecánica newtoniana y ecuaciones diferenciales.
 
-Introducción
+***
+## Antecedentes
+En el marco de la asignatura Programación e Introducción a los Métodos Numéricos orientada por el docente Ricardo Amezquita en la Universidad Nacional de Colombia en el semestre 2021-A, los estudiantes Brian Santiago Vasquez Marin, Jeisson Andrés Abril Masmelas, Daniel Eduardo Bernal Lozano, Nelson Andres Rodriguez Mora y Sebastian Augusto Ojeda Franco desarrollamos el proyecto Parabolic Shot. El objetivo de este proyecto consiste en fomentar en los estudiantes de educación media, superior y en general de cualquier persona interesada el conocimiento de la física a partir de la simulación de un disparo de bala de cañon bajo diferentes condiciones. 
+
+La enseñanza de las ciencias y en especial de la física resulta esencial en la vida cotidiana, dado que ofrece ...
+
+***
+## Instalación
+
+
+
+***
+## Instrucciones de juego
+
+
+
+
+
+ viaje a través de diez mundos en los cuales se simula el movimiento de una bala de cañon que es disparada y con ayuda 
+
 
 Los textos y las imágenes que aparecen en la interfaz se cargan en archivos de texto y png respectivamente. Luego se define una función para cada parte de la interfaz, es decir, créditos e introducción, y mediante condicionales que funcionan mientras el ciclo while de cada función
 continúe, se hace que pygame reconozca los clics del mouse para continuar. Luego se definió la clase mundo, la cual admite una lista de 27 parámetros, con los datos sobre la gravedad, obstáculos, factor de pérdida en colisión contra el suelo, factor de resistencia del aire, posición del objetivo, etc.
