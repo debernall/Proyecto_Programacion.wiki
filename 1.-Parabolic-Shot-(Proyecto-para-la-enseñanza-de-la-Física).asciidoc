@@ -76,3 +76,27 @@ En los niveles en los cuales aparece un coeficiente de arrastre diferente de cer
  m*a_y = -m*g + b*v_y
 
 Podrá usar técnicas de solución de ecuaciones diferenciales y es posible que adicionalmente emplee sus habilidades algebraicas para encontrar el ángulo y la velocidad de lanzamiento adecuadas para lograr el correspondiente punto. En cualquier caso deberá recurrir a su experiencia física.
+
+***
+# Niveles
+## Espacio
+
+## Luna
+
+## Gliese 581-C
+
+## Trappist-1D
+
+## Próxima B
+
+## Marte
+
+## Triton
+
+## Ganimedes
+
+## Tierra
+
+## Kepler 22b
+
+## Invasión alien
