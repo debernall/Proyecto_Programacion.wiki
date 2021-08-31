@@ -9,12 +9,58 @@ La enseñanza de las ciencias y en especial de la física resulta esencial en la
 
 ***
 ## Instalación
+Para sistemas operativos windows descargue una copia del repositorio de Parabolic Shot empleando el siguiente enlace:
 
+ https://github.com/debernall/Proyecto_Programacion/archive/refs/heads/main.zip
 
+Descomprima el archivo descargado y a continuación ejecute usando doble click:
+ 
+ proyecto.exe
+
+Ahora podrá jugar Parabolic Shot.
 
 ***
 ## Instrucciones de juego
+### Menú principal de inicio
+Esta interfaz gráfica permite al usuario acceder al primer nivel del juego por medio del botón JUGAR. Adicionalmente puede acceder a las instrucciones de juego por medio del botón INSTRUCCIONES y salir del juego usando el botón SALIR. El jugador puede en cualquier momento salir de presionando la tecla escape o cerrando directamente la ventana del juego.
 
+### Menú de gameover
+Este submenú permite al jugador acceder a una nueva partida desde el primer nivel presionando el botón VOLVER A JUGAR, volver al menú principal por medio del botón VOLVER A INICIO, ver los créditos o salir del juego. Esta pantalla muestra información acerca del nivel máximo alcanzado por el jugador y el puntaje logrado. Es posible acceder a este menú desde el juego presionando la tecla escape mientras se juega o finalizando todos los niveles. 
+
+### Parabolic Shot
+La interfaz gráfica del juego ofrece un conjunto de elementos que permite tanto de manera analítica como intuitiva acertar en el objetivo. En la parte superior de la pantalla se muestra información acerca de el ángulo en grados del lanzamiento de la bala, la velocidad inicial de lanzamiento (m/s), la posición del objetivo (m) y la gravedad del lugar donde se realiza el tiro. Los primeros niveles son llevados a cabo en el vacio por tanto no aparecen efectos debidos a fuerzas de fricción con la atmósfera; sin embargo en los últimos niveles una nueva variable llamada coeficiente de arrastre proporciona información acerca del efecto que tiene la atmósfera sobre el desplazamiento de la bala. Esta última variable aparecerá en la parte inferior derecha de la pantalla. 
+
+Un minimapa a escala se muestra en la parte inferior derecha, este minimapa da una pequeña visual al jugador sobre el desarrollo del juego. Es posible que el jugador requiera en muchas ocasiones usar dicho minimapa para evitar chocar la bala contra los diferentes obstáculos que aparecen en los mundos.
+
+Bajo los cuadros de información de la parte superior el jugador podrá encontrar el nivel que se encuentra jugando así como tambien el puntaje acumulado a lo largo de la partida. Es importante que elija el momento adecuado de su lanzamiento debido a que es probable que impacte en algun momento con satélites o robots exploradores del espacio.
+
+#### Controles
+Use las teclas subir y bajar para incrementar o disminuir la velocidad inicial de lanzamiento de la bala. La tecla de desplazamiento izquierdo le permitirá aumentar el ángulo de lanzamiento de la bala mientras que la tecla derecha le permitirá disminuir dicho ángulo medido desde el plano horizontal al cañón.
+
+En algunas ocasiones le será necesario mejorar la precisión de su lanzamiento por tanto puede acceder por medio de la tecla R a un ajuste fino de las condiciones iniciales. Para revertir el ajuste fino presione la tecla T, con lo cual podrá incrementar velocidad y angulo de lanzamiento en una unidad.
+
+La tecla ESPACIO le permitirá realizar el lanzamiento de la bala. Si logra acertar con el objetivo o no, se le permitirá repetir el nivel presionando la tecla S o avanzar al siguiente nivel presionando la tecla A. Podrá viajar a los diferentes mundos aunque no logré acertar con el objetivo, sin embargo recuerde que no obtendrá puntos hasta acertar con los diferentes objetivos. Es importante tener en cuenta que si acierta con el objetivo y decide repetir dicho nivel, entonces perderá el punto logrado en dicho nivel.
+
+Para efectos de demostración le podría ser util la tecla N, esta le permitirá previo al lanzamiento perder el nivel y con esto avanzar al siguiente sin necesidad de realizar lanzamientos en cada nivel hasta alcanzar el nivel deseado.
+
+## Física del movimiento parabólico
+
+En el vacio y bajo la acción de un campo gravitatorio, un objeto lanzado experimentará un movimiento parabólico. De las leyes de Newton se obtienen el conjunto de ecuaciones necesarias para resolver el sistema. Considere un sistema coordenado cartesiano con origen en la posición inicial de la bala de cañon, el movimiento de la bala de cañon vendrá definido por el conjunto de ecuaciones:
+
+ m*a_x = 0
+ m*a_y = -m*g
+
+Aunque inicialmente en el espacio la gravedad es aproximadamente cero y para lograr acertar solo necesitará usar sus conocimientos básicos de trigonometría, en los siguientes niveles deberá recurrir a integrales para alcanzar el objetivo. 
+
+En los niveles en los cuales aparece un coeficiente de arrastre diferente de cero deberá considerar una aproximación para el efecto de la fuerza de fricción del aire sobre la bala cuando la velocidad de lanzamiento es baja, es decir se desprecian efectos debidos a la turbulencia. El coeficiente de arrastre (b) le es suministrado en la interfaz gráfica del juego. El conjunto de ecuaciones que deberá solucionar es el siguiente: 
+
+ m*a_x = b*v_x
+ m*a_y = -m*g + b*v_y
+
+Podrá usar técnicas de solución de ecuaciones diferenciales y es posible que adicionalmente emplee sus habilidades algebraicas para encontrar el ángulo y la velocidad de lanzamiento adecuadas para lograr el correspondiente punto. En cualquier caso deberá recurrir a su experiencia física.
+
+## Obstáculos, rebotes y límites de pantalla
+En cada uno de los niveles y conforme aumenta la dificultad del juego, le aparecerán diferentes obstáculos que podrán ser satélites o robots que se desplazan a través del espacio jugable, naves esféricas, montañas o montículos de piedra que añadiran un poco de dificultad a los cálculos que debe realizar. 
 
 
 
