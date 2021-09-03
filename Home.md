@@ -1,1 +1,1 @@
-Welcome to the Proyecto_Programacion wiki!
+![](https://github.com/debernall/Proyecto_Programacion/blob/079d87923c911067ba4b62dd6a6e2e30c295516f/img_wiki/13.png)
